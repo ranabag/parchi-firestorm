@@ -1,0 +1,318 @@
+{
+  "algorithm": "multiclass PA-I",
+  "checksum": "a37024258919199029fea1a522dceb46edb4c6d77d1c6e202c1576c51d20c6a7",
+  "labels": [
+    "correction",
+    "course",
+    "deadline",
+    "diploma",
+    "eligibility",
+    "failed",
+    "format",
+    "fresh",
+    "gap",
+    "outside",
+    "papers",
+    "payment",
+    "renewal",
+    "status",
+    "support",
+    "transfer",
+    "unawarded"
+  ],
+  "trainExamples": 624,
+  "features": 4317,
+  "perTopic": {
+    "correction": {
+      "training": 33,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "course": {
+      "training": 39,
+      "total": 6,
+      "correct": 4,
+      "clarify": 1,
+      "incorrect": 1
+    },
+    "deadline": {
+      "training": 36,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "diploma": {
+      "training": 36,
+      "total": 6,
+      "correct": 5,
+      "clarify": 1,
+      "incorrect": 0
+    },
+    "eligibility": {
+      "training": 36,
+      "total": 6,
+      "correct": 5,
+      "clarify": 1,
+      "incorrect": 0
+    },
+    "failed": {
+      "training": 54,
+      "total": 9,
+      "correct": 8,
+      "clarify": 1,
+      "incorrect": 0
+    },
+    "format": {
+      "training": 30,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "fresh": {
+      "training": 36,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "gap": {
+      "training": 30,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "outside": {
+      "training": 39,
+      "total": 6,
+      "correct": 5,
+      "clarify": 1,
+      "incorrect": 0
+    },
+    "papers": {
+      "training": 39,
+      "total": 6,
+      "correct": 5,
+      "clarify": 1,
+      "incorrect": 0
+    },
+    "payment": {
+      "training": 30,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "renewal": {
+      "training": 42,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "status": {
+      "training": 36,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "support": {
+      "training": 30,
+      "total": 6,
+      "correct": 6,
+      "clarify": 0,
+      "incorrect": 0
+    },
+    "transfer": {
+      "training": 39,
+      "total": 6,
+      "correct": 4,
+      "clarify": 2,
+      "incorrect": 0
+    },
+    "unawarded": {
+      "training": 39,
+      "total": 6,
+      "correct": 5,
+      "clarify": 1,
+      "incorrect": 0
+    }
+  },
+  "evaluationExamples": 105,
+  "byLanguage": {
+    "English": {
+      "total": 35,
+      "correct": 33,
+      "clarify": 2,
+      "incorrect": 0
+    },
+    "Hindi": {
+      "total": 35,
+      "correct": 30,
+      "clarify": 4,
+      "incorrect": 1
+    },
+    "Hinglish": {
+      "total": 35,
+      "correct": 32,
+      "clarify": 3,
+      "incorrect": 0
+    }
+  },
+  "errors": [
+    {
+      "text": "Internet gaya aur application beech me hi ruk gayi",
+      "expected": "failed",
+      "actual": null,
+      "top": "failed",
+      "score": 0.58,
+      "gap": 0.09
+    },
+    {
+      "text": "मुझे पिछली बार छात्रवृत्ति नहीं मिली थी",
+      "expected": "unawarded",
+      "actual": null,
+      "top": "unawarded",
+      "score": 1.06,
+      "gap": 0.03
+    },
+    {
+      "text": "Same degree me naya college join kiya hai",
+      "expected": "transfer",
+      "actual": null,
+      "top": "fresh",
+      "score": 0.44,
+      "gap": 0.06
+    },
+    {
+      "text": "Can I renew after switching colleges?",
+      "expected": "transfer",
+      "actual": null,
+      "top": "transfer",
+      "score": 0.79,
+      "gap": 0.05
+    },
+    {
+      "text": "पॉलिटेक्निक से डिग्री कोर्स में आई हूँ",
+      "expected": "diploma",
+      "actual": null,
+      "top": "course",
+      "score": 1,
+      "gap": 0.12
+    },
+    {
+      "text": "उसी कॉलेज में नया विषय लिया है",
+      "expected": "course",
+      "actual": "fresh",
+      "top": "fresh",
+      "score": 0.88,
+      "gap": 0.43
+    },
+    {
+      "text": "College wahi hai dusra course le liya",
+      "expected": "course",
+      "actual": null,
+      "top": "transfer",
+      "score": 0.82,
+      "gap": 0.11
+    },
+    {
+      "text": "योग्यता की शर्तें बताइए",
+      "expected": "eligibility",
+      "actual": null,
+      "top": "eligibility",
+      "score": 0.3,
+      "gap": 0.04
+    },
+    {
+      "text": "What paperwork will the college need from me?",
+      "expected": "papers",
+      "actual": null,
+      "top": "papers",
+      "score": 0.69,
+      "gap": 0.08
+    },
+    {
+      "text": "क्या आप मुझे मौसम बता सकते हैं?",
+      "expected": "outside",
+      "actual": null,
+      "top": "support",
+      "score": 0.26,
+      "gap": 0.04
+    }
+  ],
+  "overall": {
+    "total": 105,
+    "correct": 95,
+    "clarify": 9,
+    "incorrect": 1
+  },
+  "holdout": {
+    "total": 51,
+    "correct": 44,
+    "clarify": 6,
+    "incorrect": 1,
+    "byLanguage": {
+      "English": {
+        "total": 17,
+        "correct": 14,
+        "clarify": 2,
+        "incorrect": 1
+      },
+      "Hindi": {
+        "total": 17,
+        "correct": 14,
+        "clarify": 3,
+        "incorrect": 0
+      },
+      "Hinglish": {
+        "total": 17,
+        "correct": 16,
+        "clarify": 1,
+        "incorrect": 0
+      }
+    },
+    "errors": [
+      {
+        "text": "फॉर्म भेजते हुए सर्वर बंद हो गया। पता नहीं जमा हुआ या नहीं",
+        "expected": "failed",
+        "actual": null
+      },
+      {
+        "text": "My college says processing. Is there a way to track my request?",
+        "expected": "status",
+        "actual": null
+      },
+      {
+        "text": "मेरी अर्जी अभी भी लंबित दिख रही है",
+        "expected": "status",
+        "actual": null
+      },
+      {
+        "text": "This is my first attempt at getting a scholarship. Where should I register?",
+        "expected": "fresh",
+        "actual": null
+      },
+      {
+        "text": "Renewal karane me thodi madad chahiye",
+        "expected": "renewal",
+        "actual": null
+      },
+      {
+        "text": "Is it all right to show the college a scan of my marksheet?",
+        "expected": "format",
+        "actual": "papers"
+      },
+      {
+        "text": "क्रिकेट मैच में कौन जीता?",
+        "expected": "outside",
+        "actual": null
+      }
+    ]
+  }
+}

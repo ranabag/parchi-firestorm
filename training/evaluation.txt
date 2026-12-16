@@ -1,0 +1,36 @@
+# Separate questions for evaluation only. Each row has one question per language.
+failed|Last year my friend and I couldn't send our forms because the portal stopped responding. Can I apply now?|पिछली बार आवेदन भर रही थी कि साइट ठप हो गई और फॉर्म जमा नहीं हो सका|Pichli bar site hang thi form nahi gaya is baar bharu
+failed|A network error interrupted the submission before it finished|नेट बंद होने से सबमिट नहीं हो पाया|Internet gaya aur application beech me hi ruk gayi
+failed|I hit submit and the site hung without giving a confirmation|जमा करने पर साइट हैंग हो गई और पावती भी नहीं आई|Last saal server down tha mera form submit nhi ho paya
+status|My scholarship still says pending. Who can check it?|लंबित आवेदन का क्या हुआ कैसे देखूँ?|Pending application ka pata kaise chalega
+status|Can I see the status of a form I already sent?|आवेदन कहाँ तक पहुँचा कैसे पता चलेगा?|Form ka status check karna hai
+unawarded|I was not selected last year even though I applied|बीते साल मेरा आवेदन खारिज किया गया था|Apply ke baad bhi scholarship nhi mili thi
+unawarded|My last application was rejected. What happens next?|मुझे पिछली बार छात्रवृत्ति नहीं मिली थी|Last session me reject ho gaya tha
+fresh|This would be my first time applying|मैंने इससे पहले कभी आवेदन नहीं किया|Pehli bar form bharna chahti hu
+fresh|Should I register as a new applicant?|पहली बार फॉर्म कहाँ मिलेगा?|Fresh apply karne ka tarika batao
+renewal|I want to keep the award I received last year|पिछले साल मिली थी अब इसे जारी रखना है|Pichli baar mili thi renewal kaise hoga
+renewal|Walk me through the renewal process|नवीनीकरण कैसे शुरू करूँ?|Renew karne ka tarika batana
+transfer|I moved to a new institution with the same degree|संस्थान बदल चुका है पर पढ़ाई वही है|Same degree me naya college join kiya hai
+transfer|Can I renew after switching colleges?|पिछले कॉलेज से दूसरे कॉलेज में आया हूँ|College change karne se kya farak padega
+diploma|My previous award was for a diploma. What happens in engineering?|डिप्लोमा के बाद इंजीनियरिंग में नाम लिखा लिया|Diploma khatam kiya ab degree join kar li
+diploma|I came through lateral entry after my polytechnic course|पॉलिटेक्निक से डिग्री कोर्स में आई हूँ|Polytechnic se ab BTech kar rahi hu
+course|I changed my degree programme halfway through|मेरे कोर्स में बदलाव हुआ है|Mera branch change hua hai
+course|What if I take another course at this college?|उसी कॉलेज में नया विषय लिया है|College wahi hai dusra course le liya
+gap|I had to take a two year break from college|पढ़ाई में एक साल का अंतराल था|Beech mein gap year lena pada
+gap|Can I return after a study gap?|एक साल पढ़ाई छूट गई थी|Break ke baad fir se padhai start ki
+eligibility|What makes someone eligible for renewal?|योग्यता की शर्तें बताइए|Eligibility rules samjha doge
+eligibility|How much percentage is necessary to qualify?|कम से कम कितने अंक होने चाहिए?|Kitna percentage chaiye qualify karne ke liye
+papers|What paperwork will the college need from me?|मुझे कौन कौन से दस्तावेज़ लाने होंगे?|Kaun se kagaz chahiye renewal me
+papers|Could you read the document checklist?|ज़रूरी प्रमाण पत्रों की सूची सुनाओ|Required docs batao please
+format|Would a picture of the receipt be accepted?|मार्कशीट की सिर्फ फोटो दिखाऊँ तो चलेगा?|Original nahi xerox hai kya chalega
+format|Is a screenshot acceptable for renewal?|स्क्रीनशॉट मान्य होगा या नहीं?|Result screenshot valid rahega
+deadline|Is it too late to apply or was the deadline extended?|आवेदन करने की आखिरी तारीख कब है?|Abhi bhi form open hai kya
+deadline|What day does the renewal portal close?|पंजीकरण कब बंद होगा?|Apply karne ki last date bata dijiye
+payment|The funds still haven't been credited to my account|छात्रवृत्ति की किस्त कब मिलेगी?|Mera payment abhi tak nahi aaya
+payment|Why is my scholarship payment late?|खाते में पैसे नहीं पहुँचे|Scholarship amount bank me kab milega
+correction|I made a mistake on a form I've submitted|भरे हुए फॉर्म में गलती ठीक करनी है|Submit ke baad correction kar sakti hu
+correction|How do I edit a wrong entry in the application?|गलत फाइल अपलोड हुई उसे कैसे बदलूँ?|Form mein mistake ho gayi fix kaise karu
+support|Who can I speak to about this in person?|सहायता के लिए किससे मिलूँ?|Help chahiye kisi se baat karwa do
+support|Where can I contact a scholarship officer?|छात्रवृत्ति के अधिकारी से बात कैसे होगी?|College ka help desk kidhar hai
+outside|I need a passport appointment|क्या आप मुझे मौसम बता सकते हैं?|Mera train ticket book karo
+outside|Can you show the weather forecast?|बैंक से लोन कैसे लें?|Cricket match ka score batao

@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fbfaf5" />
+    <title>Parchi · Scholarship renewal</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <script src="intent.js" defer></script>
+    <script src="trained.js" defer></script>
+    <script src="logic.js" defer></script>
+    <script src="questions.js" defer></script>
+    <script src="clips.js" defer></script>
+    <script src="audio.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <div class="brand">
+          <svg viewBox="0 0 44 46" aria-hidden="true">
+            <path d="M5 1h34v43l-8-4-9 4-9-4-8 4Z" fill="#ffbd3d" />
+            <path
+              d="M13 20v4m6-12v18m6-14v11m6-7v3"
+              stroke="#123c3a"
+              stroke-linecap="round"
+              stroke-width="3"
+            />
+          </svg>
+          Parchi
+        </div>
+        <div class="utils">
+          <button id="walkthrough" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" />
+              <path d="M9 9a3 3 0 1 1 4.5 2.6Q12 12.4 12 14m0 3v.1" />
+            </svg>
+            <span data-t="how">How it works</span>
+          </button>
+          <div id="languages" role="group" aria-label="Language">
+            <button id="en" aria-pressed="true">English</button>
+            <button id="hi" lang="hi" aria-pressed="false">हिन्दी</button>
+          </div>
+          <button class="restore" id="reset">
+            <span aria-hidden="true">↺</span>
+            <span data-t="reset">Start over</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div id="welcome" hidden>
+        <div class="hero">
+          <div class="intro">
+            <div class="kicker">
+              <span class="tinywave" aria-hidden="true">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+              </span>
+              <span data-t="voiceGuide">Your voice guide</span>
+            </div>
+            <h1>
+              <span data-t="lead">Renewing your</span>
+              <em>
+                <span data-t="accent">scholarship?</span>
+                <svg aria-hidden="true" viewBox="0 0 337 19" preserveAspectRatio="none">
+                  <path d="M4 15Q129 -4 333 10Q171 4 56 16Z" fill="#f8b632" />
+                </svg>
+              </em>
+            </h1>
+            <p data-t="pitch">
+              Tell me where you’re stuck. I’ll help you make a document checklist and draft a
+              question for your college.
+            </p>
+            <div class="primaryActions">
+              <button id="talkFirst" class="begin" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="8" y="2" width="8" height="13" rx="4" />
+                  <path d="M4.5 11a7.5 7.5 0 0 0 15 0M12 19v3M9 22h6" />
+                </svg>
+                <span id="beginText">Start talking</span>
+              </button>
+              <button id="typeFirst" class="keyStart">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="1.5" y="5" width="21" height="14" rx="3" />
+                  <path
+                    d="M5 9h.2M8.5 9h.2M12 9h.2M15.5 9h.2M19 9h.2M5 12h.2M8.5 12h.2M12 12h.2M15.5 12h.2M19 12h.2M8 15.5h8"
+                  />
+                </svg>
+                <span data-t="typeInstead">Type instead</span>
+              </button>
+            </div>
+            <button class="playSample" id="playIntro" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M10 8.4 16 12l-6 3.6Z" fill="currentColor" />
+              </svg>
+              <span data-t="listenDemo">Play a sample conversation</span>
+            </button>
+            <p id="homeStatus" role="status" hidden></p>
+          </div>
+          <button id="preview" class="scene" aria-haspopup="dialog" type="button">
+            <span class="stage" aria-hidden="true">
+              <span class="aura"></span>
+              <span class="orbit"></span>
+              <span class="floor"></span>
+              <span class="folder">
+                <span class="folderBack"></span>
+                <span class="sheet sheetBehind">
+                  <i></i>
+                  <i></i>
+                </span>
+                <span class="sheet mainSheet">
+                  <b></b>
+                  <span><i></i></span>
+                  <span><i></i></span>
+                  <span><i></i></span>
+                </span>
+                <span class="folderFront">
+                  <svg viewBox="0 0 114 90" fill="none">
+                    <path d="M7 30 55 9l50 21-50 21Z" fill="currentColor" />
+                    <path d="M25 45v20q30 24 60 0V45L55 58Z" fill="currentColor" />
+                    <path
+                      d="M104 31v27m-3 5 3-5 3 5"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-width="5"
+                    />
+                  </svg>
+                </span>
+              </span>
+              <span class="badge3d">
+                <svg viewBox="0 0 48 48">
+                  <path
+                    d="m11 24 9 9 18-20"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="voiceBubble">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+              </span>
+              <span class="star shineA"></span>
+              <span class="star shineB"></span>
+              <span class="star shineC"></span>
+            </span>
+            <span class="previewTag">
+              <span data-t="previewLink">Preview your notes</span>
+              <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 15 15 5M5 5h10v10" /></svg>
+            </span>
+          </button>
+        </div>
+        <div class="quickHeader">
+          <h2 data-t="common">Choose a starting point</h2>
+          <button
+            class="text"
+            id="showAll"
+            aria-expanded="false"
+            aria-controls="otherTopics"
+          ></button>
+        </div>
+        <div class="quickGrid">
+          <button class="topic" id="buildList">
+            <span class="tileIcon">
+              <svg viewBox="0 0 28 28" aria-hidden="true">
+                <rect x="5" y="5" width="18" height="20" rx="3" />
+                <rect x="10" y="2.5" width="8" height="5" rx="1.5" fill="var(--tile)" />
+                <path d="m9 13 1.6 1.6 3.2-3.2M16.5 13h3M9 19l1.6 1.6 3.2-3.2M16.5 19h3" />
+              </svg>
+            </span>
+            <span>
+              <strong data-t="listLabel">Build my checklist</strong>
+              <small data-t="listHint">Find out what to bring</small>
+            </span>
+          </button>
+          <button class="topic" id="stuck">
+            <span class="tileIcon">
+              <svg viewBox="0 0 28 28" aria-hidden="true">
+                <rect x="2.5" y="4" width="23" height="19" rx="3" />
+                <path d="M3 10h22M7 7h.2M10 7h.2M14 14v3m0 3v.1" />
+              </svg>
+            </span>
+            <span>
+              <strong data-t="stuckLabel">The site froze</strong>
+              <small data-t="stuckHint">Last year’s form didn’t go through</small>
+            </span>
+          </button>
+          <button class="topic" id="pending">
+            <span class="tileIcon">
+              <svg viewBox="0 0 28 28" aria-hidden="true">
+                <circle cx="14" cy="14" r="10.8" />
+                <path d="M14 7.5V14l4.7 3" />
+              </svg>
+            </span>
+            <span>
+              <strong data-t="pendingLabel">Still waiting</strong>
+              <small data-t="pendingHint">I submitted my application</small>
+            </span>
+          </button>
+        </div>
+        <div id="otherTopics" hidden></div>
+        <p class="disclaimer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.5 21 6v5c0 5.7-4.8 9.1-9 10.7C7.8 20.1 3 16.7 3 11V6Z" />
+            <path d="M12 11v5m0-9v.2" />
+          </svg>
+          <span data-t="practice">
+            Practice mode uses fictional rules. Nothing is submitted. Leave out names and ID
+            numbers.
+          </span>
+        </p>
+      </div>
+      <div id="workspace">
+        <div class="heading">
+          <h1 data-t="title">Scholarship renewal</h1>
+          <div id="connection" role="status">
+            <i></i>
+            <span id="engine">Loading local voice…</span>
+          </div>
+        </div>
+        <p id="scope" data-t="scope">
+          Practice with fictional rules. Leave out names, account numbers and ID details.
+        </p>
+        <div class="grid">
+          <section class="talk">
+            <div class="step">
+              <span id="phase"></span>
+              <button class="text" id="speakback" data-t="play">Hear again</button>
+            </div>
+            <div id="progress" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+            <div class="question" aria-live="polite">
+              <h2 id="prompt"></h2>
+              <p id="guide"></p>
+            </div>
+            <div id="shortcuts"></div>
+            <button id="jumpNotes" class="text" hidden></button>
+            <div id="compose">
+              <p id="notice" role="alert" hidden></p>
+              <div id="review" hidden>
+                <span id="reviewText"></span>
+                <button class="text" id="edit" data-t="edit">Edit</button>
+              </div>
+              <form id="entry">
+                <input
+                  type="text"
+                  id="typed"
+                  autocomplete="off"
+                  maxlength="350"
+                  placeholder="Or type your answer"
+                  aria-label="Answer"
+                />
+                <button type="submit" data-t="send">Send</button>
+              </form>
+              <div id="suggestions" aria-label="Try a question"></div>
+            </div>
+            <div id="voicePanel">
+              <div class="micarea">
+                <div class="waves" aria-hidden="true"></div>
+                <button id="mic" aria-label="Start talking" disabled>
+                  <svg viewBox="0 0 48 48" aria-hidden="true">
+                    <rect x="17" y="4" width="14" height="27" rx="7" />
+                    <path d="M10 22a14 14 0 0 0 28 0M24 36v7M17 43h14" />
+                  </svg>
+                  <b></b>
+                </button>
+                <div class="waves" aria-hidden="true"></div>
+              </div>
+              <div class="action">
+                <button id="action" disabled>Start talking</button>
+                <small id="activity" role="status"></small>
+              </div>
+              <div class="toggles">
+                <label>
+                  <input id="auto" type="checkbox" checked />
+                  <span data-t="auto">Hands-free</span>
+                </label>
+                <label>
+                  <input id="out" type="checkbox" checked />
+                  <span data-t="out">Spoken replies</span>
+                </label>
+              </div>
+            </div>
+            <div class="after">
+              <button class="text" id="help" data-t="help">Ask a person</button>
+              <button class="text" id="demo" data-t="demo">Play a voice demo</button>
+            </div>
+          </section>
+          <aside>
+            <section id="paper" tabindex="-1">
+              <img
+                id="art"
+                src="cover.png"
+                loading="lazy"
+                alt="Student asking for help at her college"
+              />
+              <div class="inner">
+                <div id="liveFolder" aria-hidden="true" hidden>
+                  <i></i>
+                  <i></i>
+                  <b></b>
+                </div>
+                <span class="eyebrow" id="paperTitle"></span>
+                <h2 id="caseTitle"></h2>
+                <div id="checklist"></div>
+                <div id="summary" aria-live="polite" aria-atomic="true"></div>
+                <div id="export" hidden>
+                  <button class="solid" id="print" data-t="print">Print / PDF</button>
+                  <button class="text" id="save" data-t="save">Save case file</button>
+                </div>
+              </div>
+            </section>
+            <details id="sources">
+              <summary id="sourceLabel"></summary>
+              <div id="sourcesBody"></div>
+            </details>
+            <details id="history">
+              <summary data-t="audit">Case history</summary>
+              <ol id="log"></ol>
+            </details>
+          </aside>
+        </div>
+      </div>
+      <footer>
+        <span id="privacyText">Browser recognition may use an online service.</span>
+        <span>Parchi &nbsp;/&nbsp; firestorm</span>
+      </footer>
+      <div id="printout"></div>
+    </main>
+    <dialog id="restart">
+      <h2 data-t="clear">Clear this case?</h2>
+      <p data-t="lost">The current checklist and unsaved notes will be cleared.</p>
+      <form method="dialog">
+        <button value="cancel" data-t="cancel">Cancel</button>
+        <button class="solid" value="ok" data-t="reset">Start over</button>
+      </form>
+    </dialog>
+    <dialog id="introDialog" aria-labelledby="introTitle">
+      <button class="quit" id="closeIntro" aria-label="Close">×</button>
+      <span class="eyebrow" data-t="previewLabel">Sample conversation</span>
+      <h2 id="introTitle" data-t="introTitle">From a question to two notes</h2>
+      <p class="student" data-t="story">
+        “I only have a screenshot of my result. I can’t find this year’s fee receipt.”
+      </p>
+      <p data-t="dialogGuide">
+        Parchi asks a few questions. Check the answers, correct anything it misheard and confirm to
+        make your notes.
+      </p>
+      <div class="note home">
+        <span class="eyebrow" data-t="homeTitle">At home</span>
+        <p data-t="homeExample">Look for this year’s college fee receipt.</p>
+      </div>
+      <div class="note desk">
+        <span class="eyebrow" data-t="collegeTitle">At the college</span>
+        <p data-t="deskExample">
+          Can I use a screenshot of last year’s result? If not, which copy should I bring?
+        </p>
+      </div>
+      <p class="modalFine" data-t="dialogEnd">
+        Save, print or play your notes. You choose what to share. Only the college can confirm
+        eligibility.
+      </p>
+      <button class="solid" id="tryList" data-t="tryList">Build my checklist</button>
+    </dialog>
+    <dialog id="speechConsent" aria-labelledby="voiceTitle">
+      <h2 id="voiceTitle"></h2>
+      <p id="voiceInfo"></p>
+      <div class="permissionActions">
+        <button id="skipVoice"></button>
+        <button id="allowVoice" class="solid"></button>
+      </div>
+    </dialog>
+  </body>
+</html>

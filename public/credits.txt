@@ -1,0 +1,5 @@
+Parchi synthetic speech
+Indian English, en_lim_F by Sulabh Katiyar, Indic Tiny TTS Indian English (2026). https://huggingface.co/sulabhkatiyar/indic-tiny-tts-english
+Training data from LIMMITS 2024, SYSPIN project, © Indian Institute of Science Bangalore, SPIRE Lab, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Model and data unchanged. Matcha-TTS and Vocos.
+Hindi, Piper Priyamvada https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/priyamvada/medium
+Recordings synthesized from fictional examples.

@@ -1,0 +1,209 @@
+# Each line contains a topic and three distinct student utterances. English | Hindi | Hinglish
+failed|We were filling the scholarship form last year but the site got hung and the application didn't submit. Am I eligible now?|पिछले साल फॉर्म भरते समय वेबसाइट अटक गई थी। आवेदन नहीं गया। अब क्या करूँ?|Pichle saal site hang ho gayi thi aur form submit nahi hua ab eligible hoon kya
+failed|The portal froze when I pressed submit. Did my application reach anyone?|सबमिट करते ही पोर्टल रुक गया। फॉर्म पहुँचा होगा क्या?|Submit pe click kiya aur portal freeze ho gaya
+failed|My form is stuck in draft even after I tried to send it|भेजने के बाद भी फॉर्म ड्राफ्ट में अटका है|Form abhi bhi draft mein dikha raha hai
+failed|The website crashed during final submission|आखिरी चरण पर वेबसाइट बंद हो गई थी|Last step par website crash ho gayi
+failed|I lost the internet connection while submitting my application|आवेदन जमा करते समय इंटरनेट कट गया|Submit karte time net chala gaya tha
+failed|We couldn't complete the application because of a server error|सर्वर की गड़बड़ी से आवेदन पूरा नहीं हुआ|Server error aaya toh apply nahi kar payi
+failed|My application did not go through. Can I try again?|मेरा आवेदन जमा नहीं हुआ। क्या दोबारा भरूँ?|Application submit nahi hui dobara bhar sakti hu
+failed|The submit button stopped working on the last day|अंतिम दिन सबमिट बटन काम नहीं कर रहा था|Last date ko submit button nahi chala
+failed|I saved the form but never submitted it last year|पिछले साल सिर्फ फॉर्म सेव किया था जमा नहीं किया|Last year save kiya par final submit reh gaya
+failed|The page timed out while I was applying|आवेदन करते वक्त पेज का समय खत्म हो गया|Form bharte bharte session expire ho gaya
+failed|The scholarship site was down and I missed submission|साइट नहीं चली और मैं फॉर्म नहीं भर सकी|Portal down tha isliye jama nahi kar paya
+failed|My friend and I tried applying but both forms failed to submit|हम दोनों ने कोशिश की पर किसी का आवेदन जमा नहीं हुआ|Mera aur dost ka form dono submit nahi hue
+failed|It was loading forever so I couldn't finish the form|पेज लोड होता रहा और आवेदन अधूरा रह गया|Loading hoti rahi aur form adhoora hai
+failed|I was halfway through the form and the browser stopped responding|आधा फॉर्म भरते ही ब्राउज़र हैंग हो गया|Beech me browser hang ho gaya tha
+failed|No confirmation came after I clicked submit|जमा करने के बाद कोई पावती नहीं मिली|Submit dabaya par koi confirmation nahi aaya
+failed|I tried last year but I could not submit my scholarship. Am I eligible this year?|पिछली बार आवेदन नहीं कर पाया क्या इस बार कर सकता हूँ?|Pichli baar scholarship submit nahi hui is baar kya karu
+status|Where can I check my application status?|मेरे आवेदन की स्थिति कहाँ देखूँ?|Apna application status kaise dekhu
+status|I submitted the form and it still shows pending|मेरे जमा किए फॉर्म पर अभी तक लंबित लिखा है|Form submit ho gaya par pending dikha raha hai
+status|Did the department receive the form I submitted?|जमा किया हुआ फॉर्म विभाग को मिला या नहीं?|Mera submitted form department tak pahuncha kya
+status|How do I track the progress of my scholarship?|छात्रवृत्ति की प्रगति कैसे देखूँ?|Scholarship ko track kaise karun
+status|Has my application been accepted yet?|क्या मेरा आवेदन स्वीकार हुआ है?|Mera application accept hua ya nahi
+status|Where is my renewal application now?|मेरा नवीनीकरण आवेदन कहाँ तक पहुँचा है?|Renewal ka status kya hai abhi
+status|My application is under review. What does that mean?|आवेदन की जाँच चल रही है। इसका क्या मतलब है?|Review me hai iska meaning kya hai
+status|How can I check if the result is out for scholarship selection?|चयन का नतीजा कहाँ मिलेगा?|Selection list aayi hai kya
+status|My application status has not changed for weeks|कई हफ्ते से आवेदन की स्थिति नहीं बदली|Kai hafto se status same hai
+status|I have an acknowledgement. Can I look up my form?|मेरे पास पावती है। आवेदन कैसे खोजूँ?|Acknowledgement se form track ho sakta hai
+unawarded|I applied last year but didn't get the scholarship. Can I apply again?|पिछले साल आवेदन किया पर छात्रवृत्ति नहीं मिली। अब क्या करूँ?|Last year apply kiya tha par scholarship nahi mili
+unawarded|The college rejected my last application|कॉलेज ने पिछला आवेदन अस्वीकार कर दिया|Pichla form reject hua tha ab kya karu
+unawarded|My name wasn't on the final scholarship list|अंतिम सूची में मेरा नाम नहीं आया था|Final list mein naam nahi tha
+unawarded|I did not receive an award for my previous year|पिछले साल मुझे कोई छात्रवृत्ति नहीं मिली|Pichhle saal koi award nhi mila
+unawarded|I got a rejection notice last year. Does that affect me now?|पिछले साल आवेदन खारिज हुआ था क्या इस बार असर होगा?|Last year rejection aaya tha is baar eligible hu kya
+unawarded|My form was submitted but I wasn't selected|आवेदन जमा हुआ था लेकिन मेरा चयन नहीं हुआ|Submit ho gaya tha selection nahi hua
+unawarded|They turned down my application. Can I try again?|मेरा आवेदन नामंजूर हुआ। क्या फिर से कोशिश करूँ?|Meri scholarship reject ho gayi fir bharu
+unawarded|I never got this award despite applying|कोशिश करने पर भी कभी छात्रवृत्ति नहीं मिली|Apply kiya par kabhi nahi mili
+unawarded|I was not awarded the scholarship last term|पिछली बार मुझे नहीं चुना गया था|Last term me award nahi hua
+unawarded|My previous renewal was denied|पिछला नवीनीकरण मंजूर नहीं हुआ|Pichli renewal deny ho gayi thi
+fresh|How do I apply for the first time?|पहली बार आवेदन कैसे करूँ?|Pehli baar apply kaise karu
+fresh|I'm a new applicant. Where do I start?|मैं नया आवेदक हूँ। शुरुआत कहाँ से करूँ?|New applicant hoon shuru kahan se karu
+fresh|I've never applied for any scholarship before|पहले कभी छात्रवृत्ति का फॉर्म नहीं भरा|Kabhi scholarship ka form nahi bhara
+fresh|Do I need a fresh application?|क्या नया आवेदन देना होगा?|Fresh application bharna padega kya
+fresh|I just joined first year and want to register|अभी पहले वर्ष में दाखिला लिया है। पंजीकरण कैसे करूँ?|First year me admission liya hai registration kaise hoga
+fresh|Where is the new student registration form?|नए छात्र के पंजीकरण का फॉर्म कहाँ है?|New student ka form kahan milega
+fresh|Is this for first time applicants too?|क्या पहली बार आवेदन करने वाले भी भरें?|First time walon ke liye bhi hai kya
+fresh|I missed applying last year and want to start now|पिछले साल आवेदन नहीं किया अब करना है|Last year apply nahi kiya ab fresh bharu
+fresh|I need a new application instead of renewal|मुझे नवीनीकरण की जगह नया फॉर्म चाहिए|Renewal nahi naya form chahiye
+fresh|My first college scholarship application is coming up|यह कॉलेज में मेरा पहला आवेदन है|College me first scholarship ke liye apply karna hai
+renewal|I got the scholarship last year. What should I do now?|पिछले साल स्कॉलरशिप मिली थी अब क्या करूँ?|Pichhle saal scholarship mili thi ab kya karun
+renewal|Help me renew my scholarship|मेरी छात्रवृत्ति का नवीनीकरण करना है|Mujhe scholarship renew karni hai
+renewal|How do I continue the award into my second year?|दूसरे साल में छात्रवृत्ति कैसे जारी रखूँ?|Second year ke liye kaise continue karu
+renewal|I received it last time and my course is unchanged|पिछली बार मिली है और कोर्स वही है|Last time mili thi same course chal raha hai
+renewal|Where do returning scholarship students begin?|पुराने छात्र दोबारा कहाँ से शुरू करें?|Purane students ko renewal kaise karna hota hai
+renewal|Which steps are involved in renewal?|नवीनीकरण की प्रक्रिया क्या है?|Renewal ka process samjha do
+renewal|I am continuing the same degree with last year's scholarship|वही पढ़ाई कर रही हूँ और पिछले साल छात्रवृत्ति मिली थी|Pichli scholarship isi degree me continue karu
+renewal|I already have a scholarship and want to renew it|मुझे पहले से मिलने वाली छात्रवृत्ति आगे भी चाहिए|Already scholarship hai isko renew karwana hai
+renewal|Can we start my renewal checklist?|नवीनीकरण की तैयारी शुरू करें?|Renewal ki tayari shuru kare
+renewal|I need help with this year's renewal form|इस बार नवीनीकरण फॉर्म में मदद करें|Is saal ka renewal form bharna hai
+transfer|I have changed my college. Can I still renew?|कॉलेज बदल गया है क्या नवीनीकरण होगा?|Maine college change kiya renewal chalega kya
+transfer|My scholarship came from a different institute|मेरी छात्रवृत्ति दूसरे संस्थान से आई थी|Scholarship kisi aur institute se mili
+transfer|I switched universities after first year|पहले साल के बाद विश्वविद्यालय बदला है|First year ke baad university badli
+transfer|Does the award transfer to my new college?|क्या छात्रवृत्ति नए कॉलेज में भी मिलेगी?|Naye college mein transfer ho jayegi kya
+transfer|The course is the same but I moved to another college|कोर्स वही है पर कॉलेज अलग है|Course same hai college alag hai
+transfer|Can my former institute release my scholarship record?|क्या पुराना संस्थान मेरा रिकॉर्ड दे सकता है?|Purane institute ka record transfer karwana hai
+transfer|Where should I apply after a college transfer?|कॉलेज बदलने के बाद कहाँ आवेदन करूँ?|College transfer ke baad kaha apply karu
+transfer|I left my old college and enrolled somewhere else|पुराना कॉलेज छोड़कर दूसरे में प्रवेश लिया है|Pehle wala college chhod diya hai
+transfer|Is a change of institution allowed?|क्या संस्थान बदल सकते हैं?|Institute badal gaya ab kya hoga
+transfer|Do I need proof from my previous college?|क्या पिछले कॉलेज से कोई प्रमाण लाना है?|Previous college se aur kuch lana hai
+diploma|Can I renew a scholarship from my diploma after joining a degree?|डिप्लोमा के बाद डिग्री में वही छात्रवृत्ति चलेगी?|Diploma se degree me aaya hun renewal hoga
+diploma|I got a scholarship during my diploma at my previous institute. Am I eligible now?|पुराने संस्थान में डिप्लोमा की छात्रवृत्ति मिली थी। अब क्या होगा?|Pichle institute me diploma pe mili thi ab eligible hu
+diploma|Do diploma holders have to apply afresh?|डिप्लोमा वालों को नया आवेदन करना होगा?|Diploma ke baad fresh apply karna hai kya
+diploma|After polytechnic I joined engineering through lateral entry|पॉलिटेक्निक के बाद सीधे इंजीनियरिंग में प्रवेश लिया|Polytechnic ke baad lateral entry li hai
+diploma|Can a diploma student continue this scholarship?|डिप्लोमा छात्र को भी छात्रवृत्ति मिल सकती है?|Diploma student ko scholarship milti hai kya
+diploma|My diploma ended last year and I am doing BTech now|पिछले साल डिप्लोमा पूरा हुआ अब बीटेक कर रहा हूँ|Diploma complete karke BTech me hun
+diploma|Is my old polytechnic award valid for my degree?|पॉलिटेक्निक की छात्रवृत्ति डिग्री के लिए मान्य है?|Polytechnic ka award degree me chalega
+diploma|Can I use my diploma marks for my degree application?|डिग्री के आवेदन में डिप्लोमा के अंक चलेँगे?|Diploma marks se degree ke liye apply karu
+diploma|I was in a diploma programme before this course|इस कोर्स से पहले डिप्लोमा किया है|Pehle diploma course kar raha tha
+diploma|Which option should lateral entry diploma students use?|लेट्रल एंट्री वाले डिप्लोमा छात्र क्या चुनें?|Diploma lateral entry ka option kya hai
+course|Can I continue after changing my course?|कोर्स बदलने के बाद क्या होगा?|Course change hua hai ab renew karu
+course|I switched from science to commerce|विज्ञान से वाणिज्य में आ गई हूँ|Science se commerce mein shift kiya
+course|My college is the same but my programme changed|कॉलेज वही है पर पाठ्यक्रम बदल गया|College same hai lekin course badal gaya
+course|I joined a different degree this year|इस साल दूसरी डिग्री शुरू की है|Is saal doosra course liya hai
+course|Is changing my branch a problem for renewal?|शाखा बदलने से नवीनीकरण में दिक्कत होगी?|Branch change se dikkat hogi kya
+course|I am studying a new course now|अब मैं नया कोर्स कर रहा हूँ|Ab naya course kar raha hoon
+course|Can I change subjects and keep my award?|विषय बदलने पर भी छात्रवृत्ति जारी रहेगी?|Subject badalne se scholarship ruk jayegi
+course|What happens if I leave one course for another?|एक कोर्स छोड़कर दूसरा लूँ तो क्या होगा?|Ek course chhod ke dusra join karu toh
+course|I have moved from graduation to a masters course|स्नातक से स्नातकोत्तर में गई हूँ|Graduation ke baad masters me aa gayi
+course|I am no longer on the same course|अब मेरा कोर्स पहले वाला नहीं है|Same course nahi hai mera
+gap|I took a gap year. Can I renew?|एक साल का अंतराल हो गया। अब क्या होगा?|Ek saal ka gap hai renewal hoga kya
+gap|Does a break in studies affect my scholarship?|पढ़ाई में रुकावट से छात्रवृत्ति पर असर पड़ेगा?|Padhai me break aa gaya tha
+gap|I skipped last year's renewal|पिछले साल नवीनीकरण छूट गया था|Pichle saal renewal skip ho gaya
+gap|I resumed my studies after two years|दो साल बाद पढ़ाई फिर शुरू की है|Do saal baad padhai resume ki
+gap|I missed a year in college|कॉलेज का एक साल छूट गया|College mein ek saal chhoot gaya
+gap|Do I need a gap certificate?|क्या अंतराल का प्रमाण पत्र लगेगा?|Gap certificate lagega kya
+gap|My scholarship stopped during a study break|पढ़ाई रोकने पर छात्रवृत्ति बंद हो गई|Break me meri scholarship ruk gayi thi
+gap|Can I restart after missing one renewal cycle?|एक बार नवीनीकरण छूटने के बाद फिर शुरू करूँ?|Ek renewal miss hua fir se kar sakte hain
+eligibility|Am I eligible for this scholarship?|क्या मैं इस छात्रवृत्ति के लिए पात्र हूँ?|Main eligible hu kya
+eligibility|What are the eligibility criteria for renewal?|नवीनीकरण के लिए पात्रता क्या है?|Renewal eligibility criteria kya hai
+eligibility|Who can apply for this scholarship?|इस छात्रवृत्ति के लिए कौन आवेदन कर सकता है?|Kaun kaun apply kar sakta hai
+eligibility|Do I qualify this year?|क्या मैं इस वर्ष योग्य हूँ?|Kya is baar qualify karta hun
+eligibility|I am eligible now|क्या अब मुझे मिल सकती है?|Ab scholarship mil sakti hai kya
+eligibility|Is there a minimum percentage to qualify?|पात्रता के लिए कितने प्रतिशत चाहिए?|Minimum percentage kitni chahiye
+eligibility|Can a student with a backlog renew?|एक विषय बाकी हो तो पात्र हैं?|Backlog hai toh eligible hun kya
+eligibility|Is family income checked for eligibility?|पात्रता में परिवार की आय देखी जाती है?|Family income ki limit kya hai
+eligibility|What marks do I need for the scholarship?|छात्रवृत्ति के लिए कितने अंक ज़रूरी हैं?|Scholarship ke liye kitne marks chahiye
+eligibility|Can I get this along with another scholarship?|दो छात्रवृत्तियाँ साथ मिल सकती हैं?|Do scholarships ek saath le sakte hain
+papers|What documents do I need for renewal?|नवीनीकरण के लिए कौन से कागज़ चाहिए?|Renewal ke liye kaun se documents lagenge
+papers|What should I bring to the college office?|कॉलेज के दफ्तर में क्या लेकर जाऊँ?|College office me kya leke jaun
+papers|Give me the list of required papers|ज़रूरी कागज़ों की सूची बताइए|Required papers ki list batao
+papers|Which certificates should I keep ready?|कौन से प्रमाण पत्र तैयार रखूँ?|Kaunse certificates ready rakhu
+papers|Do I need a fee receipt and marksheet?|क्या फीस की रसीद और मार्कशीट चाहिए?|Fee receipt aur marksheet chahiye kya
+papers|Tell me the checklist for my renewal|नवीनीकरण की सूची बताएं|Renewal ki checklist bol do
+papers|Is a marksheet needed?|क्या अंकपत्र ज़रूरी है?|Marksheet compulsory hai kya
+papers|Which year's fee receipt do you need?|किस साल की फीस की रसीद लगेगी?|Kis year ki fees receipt lagegi
+papers|What do I have to show as proof?|सबूत के तौर पर क्या दिखाना है?|Proof mein kya dikhana hai
+papers|What paperwork should I prepare?|क्या कागज़ तैयार करूँ?|Kya kya kagaz lagenge
+format|Can I use a screenshot of my result?|क्या रिजल्ट का स्क्रीनशॉट चलेगा?|Result ka screenshot chalega kya
+format|Will you accept a photocopy of the marksheet?|क्या मार्कशीट की फोटोकॉपी मान्य है?|Marksheet ka xerox chalega
+format|Is an online copy of my receipt valid?|रसीद की ऑनलाइन प्रति मान्य है?|Online receipt ki copy valid hai kya
+format|Do I need the original or a photo?|असली कागज़ चाहिए या फोटो चलेगी?|Original chahiye ya photo
+format|Can I use a scan instead of a paper copy?|कागज़ की जगह स्कैन दिखा दूँ?|Hard copy ke badle scan de sakta hu
+format|The receipt is blurry. Will it count?|रसीद साफ नहीं है। क्या चलेगी?|Receipt blur hai kya chalegi
+format|Is a digital marksheet acceptable?|डिजिटल अंकपत्र चलेगा?|Digital marksheet valid hogi
+format|Can I show a fee payment screenshot as proof?|फीस भरने का स्क्रीनशॉट दिखा सकती हूँ?|Payment ka screenshot dikha sakta hu
+deadline|What is the last date to apply?|आवेदन की अंतिम तिथि क्या है?|Form bharne ki last date kya hai
+deadline|Is the renewal window still open?|नवीनीकरण के लिए आवेदन अभी खुले हैं?|Renewal abhi open hai kya
+deadline|When is the deadline for the scholarship?|छात्रवृत्ति का आवेदन कब तक है?|Scholarship ki deadline kab hai
+deadline|Has the deadline been extended?|क्या अंतिम तारीख आगे बढ़ी है?|Last date extend hui kya
+deadline|How many days are left to submit the form?|फॉर्म जमा करने के लिए कितने दिन बचे हैं?|Submit karne ke kitne din bache
+deadline|I missed the deadline. Can I still apply?|आखिरी तारीख निकल गई। अब आवेदन होगा?|Last date nikal gayi ab kar sakte hai
+deadline|When does registration start?|पंजीकरण कब शुरू होगा?|Registration kab start hoga
+deadline|Is today the final day for renewal?|क्या आज नवीनीकरण का आखिरी दिन है?|Aaj renewal ka last din hai kya
+deadline|When do applications close?|आवेदन कब बंद होंगे?|Form kab tak bhar sakte hain
+deadline|Can I apply after the closing date?|अंतिम तिथि के बाद आवेदन कैसे होगा?|Closing date ke baad apply karu kya
+payment|My scholarship was approved but money hasn't arrived|छात्रवृत्ति मंजूर हो गई लेकिन पैसे नहीं आए|Approve ho gaya par paisa nahi aaya
+payment|When will the amount reach my bank?|मेरे खाते में रकम कब आएगी?|Account me amount kab aayega
+payment|Why has my payment been delayed?|भुगतान में देरी क्यों हो रही है?|Payment delay kyun hai
+payment|The first instalment hasn't been credited|पहली किस्त खाते में नहीं आई|First installment credit nahi hui
+payment|How can I track the payment?|भुगतान की स्थिति कैसे देखें?|Payment status kaise dekhu
+payment|My payment failed after selection|चयन के बाद भुगतान असफल हुआ|Selection hua tha par payment fail ho gaya
+payment|When will I get the scholarship money?|छात्रवृत्ति का पैसा कब मिलेगा?|Scholarship ke paise kab milenge
+payment|The portal says paid but I have no deposit|पोर्टल पर भुगतान हो चुका है पर पैसे नहीं मिले|Paid dikha raha hai bank me nahi aaya
+correction|I entered the wrong details in my submitted form|जमा किए फॉर्म में जानकारी गलत भर दी|Form mein galat details daal di
+correction|How can I correct a spelling mistake in the application?|आवेदन में वर्तनी की गलती कैसे सुधारूँ?|Spelling mistake kaise correct karu
+correction|Can I edit my application after submission?|जमा करने के बाद फॉर्म बदल सकता हूँ?|Submit karne ke baad edit kaise hoga
+correction|I uploaded the wrong document by mistake|गलती से गलत दस्तावेज़ अपलोड कर दिया|Wrong document upload ho gaya
+correction|Is there a correction window for my form?|फॉर्म सुधारने का समय मिलता है?|Correction window hai kya
+correction|My submitted application has an error|जमा किए आवेदन में गलती है|Submitted form me mistake hai
+correction|Can the college unlock my form for edits?|सुधार के लिए कॉलेज से फॉर्म खुलवा सकता हूँ?|Form unlock karwa ke edit karu
+correction|Where can I fix an incorrect entry?|गलत प्रविष्टि कहाँ ठीक करूँ?|Galat entry kaise sudharu
+support|Who should I contact for help?|मदद के लिए किससे संपर्क करूँ?|Help ke liye kisse contact karo
+support|Please connect me to a person|किसी इंसान से बात करनी है|Kisi se baat karni hai
+support|Where is the scholarship help desk?|छात्रवृत्ति सहायता केंद्र कहाँ है?|Help desk kahan hai
+support|I need to talk to the college staff|कॉलेज के कर्मचारी से बात करनी है|College staff se baat karni hai
+support|Can a real person verify this?|क्या कोई अधिकारी इसकी जाँच कर सकता है?|Koi officer verify kar sakta hai kya
+support|Whom can I ask at my college?|कॉलेज में किससे पूछूँ?|College me kisko puchu
+support|Is there a helpline number?|क्या कोई हेल्पलाइन है?|Helpline ka number hai kya
+support|I would like to speak with someone|मुझे किसी से बात करनी है|Mujhe human help chahiye
+outside|Can you renew my passport?|मेरा पासपोर्ट बनवा दें|Passport renew karna hai
+outside|Where can I get a driving licence?|ड्राइविंग लाइसेंस कैसे बनेगा?|Driving licence kaise milega
+outside|Is it going to rain today?|आज बारिश होगी क्या?|Aaj ka weather kya hai
+outside|Tell me a joke|एक चुटकुला सुनाओ|Joke sunao
+outside|Help me apply for a bank loan|बैंक का ऋण कैसे लूँ?|Bank loan ke liye apply karu
+outside|When is my train arriving?|मेरी गाड़ी कब आएगी?|Train kab aa rahi hai
+outside|How can I renew my insurance policy?|बीमा फिर से करवाना है|Insurance renewal kab hoga
+outside|I want to check my food order status|खाने का ऑर्डर कहाँ पहुँचा?|Mera food order kaha hai
+outside|Will you pay my electricity bill?|बिजली का बिल भरना है|Bijli ka bill pay karna hai
+outside|What's the cricket score?|क्रिकेट का स्कोर क्या है?|Match ka kya score hai
+failed|The page went blank during submission. Can I still apply?|आवेदन भेजने के दौरान पन्ना खाली हो गया|Send karte hi page blank ho gaya
+failed|The website hung just before the form was submitted|फॉर्म जमा होने से पहले ही साइट फँस गई|Site hang hui final submit ke pehle
+status|Was my submitted form verified by the institute?|कॉलेज में मेरी अर्जी की जाँच हुई या नहीं?|Mera form verify hua hai ya pending hai
+status|My application has been sent for verification|आवेदन सत्यापन के लिए भेज दिया गया है|Verification ke liye mera application gaya hai
+unawarded|I have not received the award even once|मुझे एक बार भी छात्रवृत्ति नहीं मिली है|Mujhe kabhi bhi scholarship nahi mili thi
+unawarded|I was refused an award in my second year|दूसरे साल मेरा चयन नहीं हुआ था|Second year me scholarship nahi mili mujhe
+unawarded|I didn't receive the scholarship last time. Do I qualify now?|आवेदन किया था लेकिन मुझे छात्रवृत्ति नहीं मिली|Apply karne ke baad bhi mujhe award nahi mila
+fresh|How do new students submit their first form?|नया आवेदन पहली बार किस तरह भेजें?|Pehla form jama karne ka process batao
+fresh|This is my first scholarship season|इस बार मैं पहली बार पंजीकरण कर रहा हूँ|Main first time student registration kar rahi hu
+renewal|I received the award and want to continue this year|मुझे छात्रवृत्ति मिल चुकी है आगे क्या करना है|Mili thi ab aage continue karni hai
+renewal|Explain the renewal steps to me|मुझे क्रम से नवीनीकरण समझाइए|Renewal process step by step bataiye
+renewal|My award was granted last year. How do I renew?|मुझे पिछले साल की छात्रवृत्ति मिल गई थी|Last year scholarship mili thi renew karna hai
+renewal|I received the scholarship for my first year|पहले साल छात्रवृत्ति मिली थी|First year mein paisa mila tha
+transfer|My institution has changed since the previous award|छात्रवृत्ति मिलने के बाद संस्थान बदल लिया है|Pichli bar se ab institute change ho chuka hai
+transfer|I have been transferred to another institution|मेरा स्थानांतरण दूसरे संस्थान में हुआ है|Dusri university mein transfer liya hai
+transfer|I kept my major and changed institutions|पढ़ाई वही कर रही हूँ पर नए कॉलेज से|Major wahi hai dusre college se kar raha hu
+diploma|The scholarship was for a polytechnic diploma before|पहले पॉलिटेक्निक में छात्रवृत्ति मिली है|Polytechnic scholarship ko continue kaise kare
+diploma|Is there a scholarship for lateral entry after a diploma?|डिप्लोमा के बाद लेटरल एंट्री ली है। क्या नियम हैं?|Lateral admission diploma ke baad hua hai
+course|I am considering another course. Can I keep my scholarship?|इसी संस्थान में नए विषय की पढ़ाई शुरू की है|Isi college mein course switch karna hai
+course|Can I transfer to another subject within my university?|विश्वविद्यालय वही है लेकिन विषय बदलना है|Purana subject chhod ke naya lena hai
+course|Does taking a different course require applying again?|दूसरा पाठ्यक्रम चुनने पर क्या फिर आवेदन करना होगा?|Different course me admission liya hai
+gap|I returned to college after a break. Is that a problem?|कॉलेज की पढ़ाई एक साल रोक दी थी|Ek saal ke break ke baad college dobara join kiya
+gap|What are the rules if there is a study gap?|पढ़ाई में अंतराल के क्या नियम हैं?|Study gap ko lekar kya rules hain
+eligibility|Could you explain the qualifying conditions?|पात्रता की शर्तें क्या हैं और कौन योग्य है?|Eligibility ke rules kya hain
+eligibility|What are the academic requirements for eligibility?|न्यूनतम शैक्षणिक योग्यता क्या है?|Kaunsi qualification honi chahiye
+papers|Which paperwork should accompany my form?|आवेदन में कौन कौन से दस्तावेज़ लगाने हैं?|Kya kya kagaz chahiye application ke sath
+papers|What certificates and documents does my college require?|कॉलेज ने दस्तावेज़ माँगे हैं क्या दूँ?|College me kaunse documents dene honge
+papers|Do I need any more paperwork for the scholarship?|अतिरिक्त दस्तावेज़ भी चाहिए क्या?|Renewal mein extra kagaz bhi dene honge kya
+format|Is a printed copy of the result enough?|रिजल्ट का प्रिंट दिखा सकती हूँ?|Result ka printout acceptable hai kya
+format|Will a photograph do until the original arrives?|असली प्रति मिलने तक फोटो चलेगी?|Photo copy se kaam ho jayega
+deadline|What is the cutoff date for this year's application?|इस बार आवेदन की आखिरी तारीख बताइए|Application ka closing date kya hai
+deadline|Will the portal reopen for late applications?|देरी से आवेदन के लिए पोर्टल फिर खुलेगा?|Late form ke liye portal reopen hoga kya
+payment|I am waiting for my second instalment|मुझे दूसरी किस्त मिलने का इंतजार है|Dusri kist kab aayegi
+payment|Is there a release date for the funds?|पैसा कब तक जारी किया जाएगा?|Fund kab release hoga
+correction|What is the procedure for corrections after submission?|आवेदन जमा होने पर त्रुटि कैसे सुधारें?|Submission ke baad form correction kaise kare
+correction|Can I update my details in the submitted application?|जमा किए हुए फॉर्म में बदलाव करूँ?|Submit ki hui details badal sakte hai kya
+correction|The portal is locked and I need to correct my form|आवेदन में सुधार चाहिए लेकिन पोर्टल बंद है|Form submit ho chuka hai ab change karna hai
+support|How do I reach the scholarship office?|छात्रवृत्ति कार्यालय के अधिकारी से संपर्क करना है|Scholarship officer se baat kaise ho
+support|Is there an officer I can talk to in person?|किस अधिकारी से बात कर सकते हैं?|Personal help ke liye kisse milu
+outside|What's the weather like tomorrow?|कल का मौसम कैसा रहेगा?|Kal barish hogi kya
+outside|Can you show me the local news?|आज के समाचार क्या हैं?|Aaj ki news batao
+outside|How can I buy a train ticket?|रेल का टिकट बुक करना है|Train ticket kaise milega

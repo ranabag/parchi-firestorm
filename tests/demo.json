@@ -1,0 +1,118 @@
+{
+  "en": [
+    {
+      "text": "I need help renewing my scholarship.",
+      "uncertain": false,
+      "lang": "en",
+      "seconds": 2.53,
+      "ms": 3406
+    },
+    {
+      "text": "Yes, that is correct.",
+      "uncertain": false,
+      "lang": "en",
+      "seconds": 1.74,
+      "ms": 3531
+    },
+    {
+      "text": "Yes, I have it.",
+      "uncertain": false,
+      "lang": "en",
+      "seconds": 1.56,
+      "ms": 3703
+    },
+    {
+      "text": "I cannot find my college fee receipt.",
+      "uncertain": false,
+      "lang": "en",
+      "seconds": 2.71,
+      "ms": 4141
+    },
+    {
+      "text": "Actually, I only have a screenshot of my result.",
+      "uncertain": false,
+      "lang": "en",
+      "seconds": 3.64,
+      "ms": 3516
+    },
+    {
+      "text": "Yes, that's right.",
+      "uncertain": false,
+      "lang": "en",
+      "seconds": 1.69,
+      "ms": 4187
+    },
+    {
+      "text": "I found my receipt.",
+      "uncertain": false,
+      "lang": "en",
+      "seconds": 1.56,
+      "ms": 3375
+    },
+    {
+      "text": "Please approve my application.",
+      "uncertain": false,
+      "lang": "en",
+      "seconds": 2.27,
+      "ms": 3437
+    }
+  ],
+  "hi": [
+    {
+      "text": "पिछ्ड़े साल, मुझे स्कौलरषिप मिली ती, अब क्या करूं?",
+      "uncertain": false,
+      "lang": "hi",
+      "seconds": 3.85,
+      "ms": 6844
+    },
+    {
+      "text": "सही हे",
+      "uncertain": false,
+      "lang": "hi",
+      "seconds": 0.72,
+      "ms": 3687
+    },
+    {
+      "text": "मेरे पास मार्कशीट है",
+      "uncertain": false,
+      "lang": "hi",
+      "seconds": 1.71,
+      "ms": 4281
+    },
+    {
+      "text": "मेरे पास पीस की रसीद नहीं है",
+      "uncertain": false,
+      "lang": "hi",
+      "seconds": 2.39,
+      "ms": 4532
+    },
+    {
+      "text": "मेरे पास सर्फ रिजल्ट का स्क्रीनशॉट है",
+      "uncertain": false,
+      "lang": "hi",
+      "seconds": 3.05,
+      "ms": 31781
+    },
+    {
+      "text": "सही हे",
+      "uncertain": false,
+      "lang": "hi",
+      "seconds": 0.72,
+      "ms": 3828
+    },
+    {
+      "text": "मेरे पास फीस की रसीद है.",
+      "uncertain": false,
+      "lang": "hi",
+      "seconds": 2.17,
+      "ms": 8063
+    },
+    {
+      "text": "मेरी स्कौलरशिट मंजूर करदो",
+      "uncertain": false,
+      "lang": "hi",
+      "seconds": 2.47,
+      "ms": 5656
+    }
+  ]
+}

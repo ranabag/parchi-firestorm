@@ -1,0 +1,13 @@
+# Vercel serves only public/. Keep the offline code and training material local.
+server/
+training/
+tests/
+tools/
+README.md
+start.cmd
+*.zip
+*.pdf
+.env*
+.venv/
+.ruff_cache/
+node_modules/

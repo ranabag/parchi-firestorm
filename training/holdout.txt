@@ -1,0 +1,18 @@
+# Final text check, separate from the development set. One triplet per topic.
+failed|I was submitting the form yesterday when the website froze and kicked me out|फॉर्म भेजते हुए सर्वर बंद हो गया। पता नहीं जमा हुआ या नहीं|Portal pe last year form bhara tha par site hang hui kuch submit nai hua
+status|My college says processing. Is there a way to track my request?|मेरी अर्जी अभी भी लंबित दिख रही है|Meri application ka status kahan check hoga
+unawarded|Last year's scholarship application was rejected at verification|पिछली बार फॉर्म देने पर भी चयन नहीं हुआ था|Form diya tha lekin scholarship nahi mili mujhe
+fresh|This is my first attempt at getting a scholarship. Where should I register?|मैंने कभी आवेदन नहीं भरा है। पंजीकरण करूँ?|Naye applicant ke liye fresh form kaise milta hai
+renewal|Please guide me through renewing the award for another year|छात्रवृत्ति जारी रखने के लिए नवीनीकरण समझा दें|Renewal karane me thodi madad chahiye
+transfer|I moved from one college to a different one after my award|मेरी छात्रवृत्ति पहले वाले संस्थान से थी और अब कॉलेज बदल गया|Pehle dusre college me padhta tha ab college badal liya hai
+diploma|I completed a diploma and then took admission directly into second year|डिप्लोमा से इंजीनियरिंग करने आई हूँ। आवेदन कैसा होगा?|Lateral entry se degree li diploma ki scholarship aage milegi
+course|My programme of study changed from arts to science|पाठ्यक्रम बदलने से छात्रवृत्ति बंद हो जाएगी क्या?|Maine dusra subject choose kar liya branch badal gayi
+gap|Am I allowed to renew after a gap of one academic year?|बीच में एक साल पढ़ाई रोकनी पड़ी। नियम क्या हैं?|Pichli renewal chhoot gayi thi ek saal break tha
+eligibility|Is there a percentage requirement to be eligible?|छात्रवृत्ति के लिए पात्रता के क्या नियम हैं?|Minimum marks ki condition hai kya
+papers|Can you tell me which documents I'll need to collect?|कौन से कागज़ जमा करने के लिए तैयार रखूँ?|Documents ki puri list mil sakti hai
+format|Is it all right to show the college a scan of my marksheet?|रसीद की फोटोकॉपी दे सकती हूँ या असली चाहिए?|Result ki photo chalegi ya original hi lagega
+deadline|Could you tell me the last day for online registration?|छात्रवृत्ति का फॉर्म कब तक खुला रहेगा?|Renewal ki deadline badhi hai ya band ho gaya
+payment|I was selected but my scholarship money is yet to arrive|किस्त का पैसा अभी तक मेरे खाते में नहीं आया|Payment credit kyun nahi ho raha ab tak
+correction|I noticed a wrong entry after submitting. How can I change it?|जमा किए फॉर्म में गलत नाम लिखा है। बदलाव कैसे होगा?|Portal par form bhej diya par correction karna hai
+support|Can someone at the help desk speak with me?|किसी कर्मचारी से मिलकर मदद लेनी है|Scholarship officer ka contact milega kya
+outside|Can you tell me when the next train leaves?|क्रिकेट मैच में कौन जीता?|Mera driving licence renew kaise hoga

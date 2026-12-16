@@ -1,0 +1,13 @@
+# Local tools, credentials and test output
+.vercel/
+.env*
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+tests/voice-results.json
+*.zip
+*.log
+Thumbs.db
+.DS_Store

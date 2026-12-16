@@ -48,7 +48,7 @@ py -3.12 -B -m server.models
 
 Edit [questions.txt](training/questions.txt) to add phrasing. Each row contains a topic, English, Hindi and Hinglish separated by vertical bars. Run `node training/train.cjs` and then `node tests/run.cjs`. The trainer generates `public/trained.js` and [report.json](training/report.json). Keep evaluation examples separate. On 51 held-out questions the 624-example classifier routed 44 correctly, requested 6 clarifications and made 1 wrong prediction. This measures text routing only.
 
-Vercel serves `public/` directly. Use **Other** with no build command. Link the existing `parchi-firestorm` project with the Vercel CLI before deploying. Run `npx vercel` for a preview and `npx vercel --prod` to update the public link. Keep personal files, training data and competition materials outside `public/`. Share the [production domain](https://parchi-firestorm.vercel.app/) because preview URLs may require sign-in.
+Vercel serves `public/` directly. A push to `main` automatically deploys to [parchi-firestorm.vercel.app](https://parchi-firestorm.vercel.app/). Check the [Vercel project](https://vercel.com/individual-c708/parchi-firestorm) for deployment status. Preview URLs may require sign-in. Keep personal files, training data and competition materials outside `public/`.
 
 ## Voice credits
 
